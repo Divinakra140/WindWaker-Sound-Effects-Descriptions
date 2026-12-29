@@ -17,4 +17,4 @@
 - Listen to a sound, open the .txt file of its folder and write what you hear after its number. Say who or what makes the sound, and what it sounds like.
 - Write it in your own words. It can be funny, as long as other people can recognize the sound.
 - If you aren't sure who makes a sound, write that too.
-- On GitHub, open the .txt file, click the pencil, write your descriptions and click "Commit changes". GitHub then helps you send them to me as a pull request.
+- On GitHub, open the .txt file, click the pencil, write your descriptions and click "Commit changes". GitHub then helps you send them to me as a pull request. You can also just submit an issue on this repo, as if reporting a bug, and just attach your .txt as files and I will add them in. Try to keep descriptions appropriate, this is a public repo. Thanks for helping!
