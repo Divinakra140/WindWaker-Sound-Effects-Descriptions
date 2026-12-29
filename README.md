@@ -3,6 +3,7 @@
 - This is a list of the sound effects in The Legend of Zelda: The Wind Waker for the GameCube. It says what each sound really sounds like and who or what makes it, written by people who listened to them.
 - The sounds in the game only have numbers and no names. If you want to find the laugh of a Wizzrobe, for example, you would have to listen to all of them one by one. With this list you can just search for it.
 - There are no sounds or game files in here, only text.
+- If you feel like adding a lot and enjoy the process, let me know and I will add you as contribtor so you can edit them freely and instantaneously. 
 
 ## How to use the list
 
