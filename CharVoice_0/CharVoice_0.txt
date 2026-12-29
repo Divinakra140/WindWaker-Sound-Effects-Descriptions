@@ -130,7 +130,7 @@ CharVoice_0
 127:
 128:
 129:
-130: areoung 130, if link sounds dont work use these
+130: around 130, if link sounds dont work use these
 131:
 132:
 133:
